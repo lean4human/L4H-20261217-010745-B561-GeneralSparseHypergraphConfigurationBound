@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010745-B561-GeneralSparseHypergraphConfigurationBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4b7d88ce89727f9c3f9a36c7c587213805fd5b355047102ac664c833f2a734f0",
+      "source": {
+        "revision": "0721f4bc942452969cea2bf1a8df8b3c98756b58",
+        "path": "README.md",
+        "sha256": "df5a23b36e16fe7d1ababd95e2a279db47bb7d8a09034a55a0984e30e3051b99",
+        "authors": [
+          "William G. Brown",
+          "Paul Erdős",
+          "Vera T. Sós"
+        ],
+        "locator": "Erdős Problems #1157, additional text, paragraph beginning “A general conjecture of Brown, Erdős, and Sós”, fixed page.html line 421. Conlon–Gishboliner–Levanzov–Shapira, arXiv:1912.08834v2, Section 1, paragraph immediately before Proposition 1.2, printed page 2.",
+        "prior_credit": "Brown, Erdős and Sós established the general probabilistic lower bound in 1973. Conlon, Gishboliner, Levanzov and Shapira proved the reduction from arbitrary uniformity and exponent to the three-uniform quadratic case in Proposition 1.2."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that for every choice of integers $r>t\\ge 2$, $s\\ge 3$ and $k\\ge (r-t)s+t+1$, the following holds as $n\\to\\infty$.\n$$\n\\operatorname{ex}_r(n,\\mathcal F_{r,k,s})=o(n^t).\n$$",
+          "title": "The general Brown–Erdős–Sós conjecture on sparse hypergraph configurations",
+          "value": "This statement gives a vertex bound for a fixed number of distinct edges at each growth exponent below the host uniformity."
+        },
+        "zh": {
+          "statement": "证明对于任意整数 $r>t\\ge 2$、$s\\ge 3$ 和 $k\\ge (r-t)s+t+1$，当 $n\\to\\infty$ 时有\n$$\n\\operatorname{ex}_r(n,\\mathcal F_{r,k,s})=o(n^t).\n$$",
+          "title": "稀疏超图构型的广义 Brown–Erdős–Sós 猜想",
+          "value": "这项猜想对低于宿主超图均匀度的各个增长指数，给出指定数量的不同超边可以集中在多少个顶点上的上界。"
+        }
+      }
+    }
+  }
 }
